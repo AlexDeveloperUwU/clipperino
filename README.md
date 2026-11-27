@@ -6,7 +6,7 @@ Clipperino is a web-based tool to manage, select and export clips from video tra
 
 ## AI usage
 
-![AI usage: Co-created](https://img.shields.io/badge/AI%20usage-Co--created-f97316)
+<img src="docs/ai/co-created.svg" alt="AI usage: Co-created" width="400" />
 
 As mentioned in [my personal README](https://github.com/AlexDeveloperUwU/alexdeveloperuwu#readme), this project's level of AI usage is **Co-created**: a lot of the project was AI-assisted.
 
@@ -48,7 +48,7 @@ Start,End,Transcript
 
 ### Generating a transcript from YouTube
 
-[`utils/Clipperino_Transcript.ipynb`](utils/Clipperino_Transcript.ipynb) is a Google Colab notebook that downloads a video's audio, transcribes it with Whisper large-v3 on a GPU runtime, and produces a `transcript.csv` ready to import. It normalizes the audio, filters hallucinated loops, splits long segments into short rows and retries long silent gaps. Open it in Colab, pick a T4 GPU runtime and follow the steps in its first cell.
+[`utils/Clipperino_Transcript.ipynb`](utils/Clipperino_Transcript.ipynb) is a Google Colab notebook that downloads a video's audio, transcribes it with Whisper large-v3 on a GPU runtime, and produces a `transcript.csv` ready to import. It normalizes the audio, filters hallucinated loops, splits long segments into short rows and retries long silent gaps. [Open it in Colab](https://colab.research.google.com/github/AlexDeveloperUwU/clipperino/blob/main/utils/Clipperino_Transcript.ipynb), pick a T4 GPU runtime and follow the steps in its first cell.
 
 ## Development
 

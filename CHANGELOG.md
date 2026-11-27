@@ -2,6 +2,16 @@
 
 All notable changes to Clipperino are documented here.
 
+## [2.5.0] - 2026-11-28
+
+### Added
+
+- The empty transcript screen links to the Colab notebook that generates a transcript CSV from a video
+
+### Changed
+
+- The README's AI usage section uses the Co-created marker SVG instead of a badge
+
 ## [2.4.0] - 2026-10-20
 
 ### Added

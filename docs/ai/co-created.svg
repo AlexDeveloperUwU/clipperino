@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="92" viewBox="0 0 400 92" fill="none" role="img" aria-label="AI usage: Co-created. AI produced a large share, under my direction and review.">
+<defs><style>
+  text{font-family:'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace}
+  .sans{font-family:Inter,'Segoe UI',Helvetica,Arial,sans-serif}
+  .pulse{animation:pulse 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes pulse{50%{opacity:.35;transform:scale(1.6)}}
+  @media (prefers-reduced-motion:reduce){.pulse{animation:none}}
+</style></defs>
+<rect x=".5" y=".5" width="399" height="91" rx="10" fill="url(#card)" stroke="#2d3a54"/>
+<linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151e2c"/><stop offset="1" stop-color="#111827"/></linearGradient>
+<text x="16" y="29" font-size="12" fill="#7d8fa8">AI usage</text>
+<rect x="88" y="12" width="102" height="24" rx="6" stroke="#f97316"/>
+<text x="139" y="28" font-size="12" text-anchor="middle" fill="#f97316">Co-created</text>
+<rect x="206" y="19" width="10" height="10" rx="2" fill="#f97316"/><rect x="220" y="19" width="10" height="10" rx="2" fill="#f97316"/><rect x="234" y="19" width="10" height="10" rx="2" fill="#f97316"/><rect x="248" y="19" width="10" height="10" rx="2" stroke="#3b4d69"/>
+<text class="sans" x="16" y="62" font-size="12" fill="#7d8fa8">AI produced a large share, under my direction</text>
+<text class="sans" x="16" y="80" font-size="12" fill="#7d8fa8">and review.</text>
+</svg>
