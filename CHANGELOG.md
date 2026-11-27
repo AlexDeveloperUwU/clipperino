@@ -2,6 +2,12 @@
 
 All notable changes to Clipperino are documented here.
 
+## [2.5.1] - 2026-11-28
+
+### Changed
+
+- The empty transcript screen leads with "Create from a video" (opens the Colab transcript notebook), followed by "Import" and "Take the tour"; the CSV format explanation and sample are gone
+
 ## [2.5.0] - 2026-11-28
 
 ### Added
